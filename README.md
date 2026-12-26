@@ -2,9 +2,7 @@
 
 A production-grade event ticketing system running on AWS EKS. Built to simulate how a real SaaS company runs its infrastructure — GitOps, observability, security policies, progressive delivery, the works.
 
-**Live:** [ticketops.apisuraj.click](http://ticketops.apisuraj.click)  
-**App code:** [github.com/Suraj8853/ticketops-platform](https://github.com/Suraj8853/ticketops-platform)  
-**K8s manifests:** [github.com/Suraj8853/ticketops-gitops](https://github.com/Suraj8853/ticketops-gitops)
+
 
 ---
 
@@ -27,7 +25,7 @@ Built across 8 phases over several weeks.
 ## How it's structured
 
 ```
-Users → Route53 (ticketops.apisuraj.click)
+Users → Route53
            → ALB
                → /api/events  → events-api  → pgbouncer → RDS PostgreSQL
                → /api/admin   → admin-api   → pgbouncer
@@ -357,7 +355,4 @@ kubectl argo rollouts promote events-api -n ticketops
 
 ---
 
-## Author
 
-Suraj Pai  
-[github.com/Suraj8853](https://github.com/Suraj8853)
